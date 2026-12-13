@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Auto Parts Inventory</string>
+
+    <!-- Login screen -->
+    <string name="login_title">Auto Parts Inventory</string>
+    <string name="login_subtitle">Starters, alternators, batteries, and brake pads at a glance</string>
+    <string name="login_header_icon">Parts box icon</string>
+    <string name="sign_in_heading">Sign in</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login">Login</string>
+    <string name="first_time">First time using the app?</string>
+    <string name="create_account">Create Account</string>
+    <string name="create_account_description">Create Account. Adds this username and password if they do not already exist.</string>
+    <string name="login_no_account">No account found for %1$s. Tap Create Account to make one.</string>
+    <string name="login_wrong_password">Wrong password. Please try again.</string>
+    <string name="login_user_exists">The username %1$s already exists. Try logging in instead.</string>
+    <string name="login_account_created">Account created for %1$s. Tap Login to sign in.</string>
+    <string name="login_create_failed">Could not create the account. Please try again.</string>
+
+    <!-- Inventory grid -->
+    <string name="inventory_title">Inventory</string>
+    <string name="signed_in_as">Signed in as %1$s</string>
+    <string name="inventory_heading">Parts in stock</string>
+    <string name="header_part_name">Part name</string>
+    <string name="header_part_number">Part #</string>
+    <string name="header_location">Location</string>
+    <string name="header_quantity">Qty</string>
+    <string name="empty_inventory">No parts yet. Tap Add Item to put your first part in the inventory.</string>
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="out_of_stock">Out of stock</string>
+    <string name="low_stock">Low stock</string>
+    <string name="decrease_description">Decrease %1$s quantity</string>
+    <string name="increase_description">Increase %1$s quantity</string>
+    <string name="delete_description">Delete %1$s from the inventory</string>
+    <string name="delete_confirm_title">Delete this part?</string>
+    <string name="delete_confirm_message">%1$s (%2$s) will be removed from the inventory.</string>
+    <string name="item_deleted">%1$s deleted</string>
+    <string name="update_failed">Could not save the new quantity.</string>
+    <string name="add_item">Add Item</string>
+    <string name="sms_alerts">SMS Alerts</string>
+    <string name="sms_summary_on">Text alerts are ON (sending to %1$s)</string>
+    <string name="sms_summary_off">Text alerts are OFF</string>
+    <string name="sms_alert_sent">Low stock text sent for %1$s</string>
+
+    <!-- Add Item screen -->
+    <string name="add_item_title">Add Item</string>
+    <string name="back_description">Back to the inventory</string>
+    <string name="add_item_heading">New part details</string>
+    <string name="part_name_label">Part name</string>
+    <string name="part_name_hint">e.g. Alternator</string>
+    <string name="part_number_label">Part number</string>
+    <string name="part_number_hint">e.g. ALT-100</string>
+    <string name="quantity_label">Starting quantity</string>
+    <string name="quantity_hint">e.g. 10</string>
+    <string name="location_label">Location</string>
+    <string name="location_hint">e.g. Aisle 3, Bin 2</string>
+    <string name="save">Save</string>
+    <string name="item_added">%1$s added</string>
+    <string name="save_failed">Could not save the part. Please try again.</string>
+
+    <!-- SMS permission screen -->
+    <string name="sms_title">SMS Alerts</string>
+    <string name="sms_icon_description">Text message icon</string>
+    <string name="sms_heading">Get a text when a part runs low</string>
+    <string name="sms_explanation">When a part\'s quantity drops to 2 or less, this app can send a text message so the part can be reordered right away. To do that, it needs permission to send SMS messages.</string>
+    <string name="sms_example">Example text: \"Low stock alert: Brake Pads (BRK-400) is down to 1.\"</string>
+    <string name="sms_optional_note">This is optional. The inventory grid works the same either way.</string>
+    <string name="phone_number_label">Phone number for alerts</string>
+    <string name="phone_number_hint">e.g. 6025551234</string>
+    <string name="allow_sms">Allow SMS Alerts</string>
+    <string name="not_now">Not Now</string>
+    <string name="sms_status_unknown">Status: SMS alerts are not set up yet.</string>
+    <string name="sms_status_granted">SMS alerts are ON. A text goes to %1$s when a part gets low.</string>
+    <string name="sms_status_denied">SMS permission was denied, so alerts are OFF. The app will keep working without texts, and low stock parts are still marked in the grid.</string>
+    <string name="sms_status_off">SMS alerts are OFF. The app will keep working without texts, and low stock parts are still marked in the grid.</string>
+
+    <!-- Text messages the app sends -->
+    <string name="sms_low_stock_message">Low stock alert: %1$s (%2$s) is down to %3$d.</string>
+    <string name="sms_out_of_stock_message">Out of stock alert: %1$s (%2$s) is at 0. Location: %3$s.</string>
+</resources>

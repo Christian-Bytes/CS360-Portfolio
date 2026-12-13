@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Auto parts warehouse theme: deep blue with an amber accent -->
+    <color name="warehouse_blue">#FF1A3A6B</color>
+    <color name="warehouse_blue_dark">#FF0F2547</color>
+    <color name="warehouse_blue_light">#FFDCE5F2</color>
+    <color name="amber_accent">#FFFFB300</color>
+    <color name="screen_background">#FFF4F6FA</color>
+    <color name="row_white">#FFFFFFFF</color>
+    <color name="row_light">#FFEAEFF6</color>
+    <color name="text_dark">#FF1C1C1C</color>
+    <color name="text_gray">#FF4A4F57</color>
+    <color name="divider_gray">#FFC5CBD3</color>
+    <color name="status_green">#FF1B5E20</color>
+    <color name="out_of_stock_red">#FFB3261E</color>
+</resources>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- item_inventory_row.xml
+     One row of the inventory grid. The top line has the four columns
+     (name, part number, location, quantity). The line under it has Delete,
+     the low stock label, and the minus and plus buttons. InventoryAdapter
+     fills in the text and sets the row color (white or light blue). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Grid cells. Same weights as the header in activity_inventory.xml. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/textItemName"
+            style="@style/GridCellText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:textStyle="bold"
+            tools:text="@string/part_name_hint" />
+
+        <TextView
+            android:id="@+id/textItemPartNumber"
+            style="@style/GridCellText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2.5"
+            tools:text="@string/part_number_hint" />
+
+        <TextView
+            android:id="@+id/textItemLocation"
+            style="@style/GridCellText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            tools:text="@string/location_hint" />
+
+        <TextView
+            android:id="@+id/textItemQuantity"
+            style="@style/GridCellText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.5"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:text="@string/quantity_hint" />
+    </LinearLayout>
+
+    <!-- Row buttons and the low stock label -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="4dp">
+
+        <!-- Delete opens a confirm box before the part is removed -->
+        <Button
+            android:id="@+id/buttonDeleteItem"
+            style="@style/DeleteButton" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- Icon plus words so low stock is not shown by color alone.
+             Hidden unless the quantity is 2 or less. -->
+        <ImageView
+            android:id="@+id/imageStockWarning"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_warning"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/textStockStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="8dp"
+            android:textColor="@color/out_of_stock_red"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            tools:text="@string/low_stock" />
+
+        <!-- Minus and plus change the quantity and save it right away -->
+        <Button
+            android:id="@+id/buttonMinus"
+            style="@style/QuantityButton"
+            android:text="@string/minus" />
+
+        <Button
+            android:id="@+id/buttonPlus"
+            style="@style/QuantityButton"
+            android:layout_marginStart="8dp"
+            android:text="@string/plus" />
+    </LinearLayout>
+
+    <!-- Thin line between parts -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider_gray" />
+
+</LinearLayout>

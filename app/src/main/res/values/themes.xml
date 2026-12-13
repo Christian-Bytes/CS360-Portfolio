@@ -1,0 +1,63 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Same colors on every screen. -->
+    <style name="Base.Theme.ChristianDrewInventoryApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/warehouse_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/warehouse_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/warehouse_blue_dark</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorError">@color/out_of_stock_red</item>
+        <item name="android:colorBackground">@color/screen_background</item>
+        <!-- Screen color is set here once instead of on every layout, which avoids overdraw -->
+        <item name="android:windowBackground">@color/screen_background</item>
+    </style>
+
+    <style name="Theme.ChristianDrewInventoryApp" parent="Base.Theme.ChristianDrewInventoryApp" />
+
+    <!-- Toolbar used at the top of the inside screens -->
+    <style name="AppToolbar">
+        <item name="android:background">@color/warehouse_blue</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/warehouse_blue_light</item>
+    </style>
+
+    <!-- Grid header cells -->
+    <style name="GridHeaderText">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <!-- Grid data cells -->
+    <style name="GridCellText">
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <!-- Small square buttons for minus and plus -->
+    <style name="QuantityButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Delete button on each row -->
+    <style name="DeleteButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textColor">@color/out_of_stock_red</item>
+        <item name="android:text">@string/delete</item>
+    </style>
+</resources>
